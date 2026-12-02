@@ -91,6 +91,7 @@ docs/COMPARISON_LOGIC.md how comparisons are decided
 - Workbooks are never copied into history; only summaries and change records are kept in `~/.excel_compare/history` (override with `EXCEL_COMPARE_HOME`). History can be turned off or cleared in Settings.
 - Reading speed depends on your Excel version, workbook size, formulas and formatting.
 
-## License
 
-Add your license here (e.g. MIT).
+
+
+
