@@ -6,11 +6,11 @@ Built with Python and PyQt5.
 
 ## Screenshots
 
+
 | | |
 |---|---|
-| ![Dashboard](docs/screenshots/01_dashboard.png) **Dashboard** | ![Compare](docs/screenshots/02_compare.png) **Choose Before / After** |
-| ![Side-by-side preview](docs/screenshots/03_results_preview.png) **Side-by-side preview with change details** | ![Change log](docs/screenshots/04_changes.png) **Searchable change log** |
-| ![Worksheets](docs/screenshots/05_worksheets.png) **Worksheet overview** | ![Live Excel controller](docs/screenshots/07_live_excel_controller.png) **Live Excel pop-out controller** |
+| ![Side-by-side preview](assets/03_results_preview.png) **Side-by-side preview with change details** | ![Change log](assets/04_changes.png) **Searchable change log** |
+
 
 ## Features
 
